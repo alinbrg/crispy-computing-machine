@@ -1,0 +1,73 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+dialog {
+	width: 100%;
+	max-width: 700px;
+	margin: 50px auto;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	button {
+		margin-left: auto;
+		display: block;
+		width: fit-content;
+	}
+	.popup-container {
+		padding: 20px;
+	}
+
+	&::backdrop {
+		background: rgba(0, 0, 0, 0.7);
+	}
+}
+
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+}
+.input-group {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	margin-bottom: 10px;
+
+	&.error {
+		input {
+			border-color: red;
+		}
+		span {
+			color: red;
+		}
+	}
+	&.success {
+		input {
+			border-color: green;
+		}
+		span {
+			color: green;
+		}
+	}
+}
+input {
+	padding: 10px;
+	border: 2px solid #ccc;
+	border-radius: 5px;
+}
+button {
+	padding: 10px;
+	border: none;
+	border-radius: 5px;
+	background-color: #031c36;
+	color: white;
+	cursor: pointer;
+	&:focus-visible {
+		outline: 2px solid #031c36;
+		outline-offset: 2px;
+	}
+}
+.message {
+	font-size: 16px;
+	margin-bottom: 20px;
+}
